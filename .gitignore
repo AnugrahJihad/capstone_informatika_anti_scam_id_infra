@@ -1,0 +1,14 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Runtime logs & backups
+logs/
+backups/
+*.log
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
